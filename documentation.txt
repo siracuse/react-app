@@ -2,12 +2,15 @@
 npx create-react-app name-of-your-app
 
 
-// extension .jsx
+// extension .jsx 
 Extension permettant d'écrire du HTML directement dans du JS
-Pour ajouter une classe => "className"
-La plupart des attributs utilise une syntaxe camelCase
-En jsx, on est obligé d'avoir un élément racine.
-On peut contourner avec les balises <> ou Fragment
-Toutes les balises doivent être fermées : input, image, etc
 
+// La syntaxe de JSX
+-Pour ajouter une classe => "className"
+-La plupart des attributs utilise une syntaxe camelCase
+-En jsx, on est obligé d'avoir un élément racine.
+-On peut contourner avec les balises <> ou Fragment
+-Toutes les balises doivent être fermées : input, image, etc
+-Tout ce qui est entre {} dans JSX est évalué comme du JavaScript.
+- () => { ... } est une fonction fléchée.
 
