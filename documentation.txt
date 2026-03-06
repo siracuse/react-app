@@ -1,0 +1,6 @@
+// Nouveau projet
+npx create-react-app name-of-your-app
+
+
+// extension .jsx
+extension permettant d'écrire du HTML directement dans du JS
